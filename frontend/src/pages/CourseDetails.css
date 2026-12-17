@@ -1,0 +1,164 @@
+
+.course-details-page {
+  min-height: 100vh;
+  background: #f1f5f9;
+}
+
+.details-navbar {
+  background: white;
+  padding: 20px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px #00000010;
+}
+
+.details-navbar h2 {
+  color: #2563eb;
+}
+
+.details-navbar a {
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.details-content {
+  padding: 40px 6%;
+}
+
+.details-content h1 {
+  color: #1e293b;
+  margin-bottom: 12px;
+}
+
+.details-content > p {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.details-content h2 {
+  color: #1e293b;
+  margin-bottom: 20px;
+}
+
+.lesson-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #00000010;
+}
+
+.lesson-card h3 {
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+.lesson-card p {
+  color: #64748b;
+  margin-bottom: 15px;
+}
+
+.lesson-card a {
+  display: inline-block;
+  margin-right: 15px;
+  margin-bottom: 8px;
+  padding: 10px 15px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.lesson-card a:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .details-content {
+    padding: 25px 15px;
+  }
+
+.progress-section {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 25px 0;
+}
+
+.progress-bar {
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #2563eb;
+  transition: width 0.3s;
+}
+
+.learning-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 25px;
+}
+
+.video-section,
+.lesson-list {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.lesson-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  margin: 15px 0;
+}
+
+.complete-btn {
+  display: block;
+  background: #16a34a;
+  color: white;
+  padding: 12px 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.complete-btn:disabled {
+  background: #64748b;
+  cursor: not-allowed;
+}
+
+.lesson-item {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 14px;
+  margin-top: 10px;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.lesson-item.active {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+@media (max-width: 768px) {
+  .learning-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+}
