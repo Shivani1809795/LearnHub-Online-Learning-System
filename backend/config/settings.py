@@ -26,10 +26,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-
     'rest_framework',
     'corsheaders',
-
     'accounts',
     'courses',
     'enrollments',
@@ -68,10 +66,7 @@ TEMPLATES = [
 
 WSGI_APPLICATION = 'config.wsgi.application'
 
-# Database configuration
-# Production: Neon PostgreSQL
-# Local: MySQL
-
+# Database: Neon in production, MySQL locally
 DATABASE_URL = config('DATABASE_URL', default='')
 
 if DATABASE_URL:
