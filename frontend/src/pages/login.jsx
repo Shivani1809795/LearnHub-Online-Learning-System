@@ -16,7 +16,7 @@ function Login() {
 
     try {
       const response = await axios.post(
-        'http://127.0.0.1:8000/api/accounts/login/',
+        'https://learnhub-backend-w8i1.onrender.com/api/accounts/login/',
         {
           username,
           password,
@@ -30,7 +30,7 @@ function Login() {
       localStorage.setItem('refreshToken', refreshToken)
 
       const profileResponse = await axios.get(
-        'http://127.0.0.1:8000/api/accounts/profile/',
+        'https://learnhub-backend-w8i1.onrender.com/api/accounts/profile/',
         {
           headers: {
             Authorization: `Bearer ${accessToken}`,

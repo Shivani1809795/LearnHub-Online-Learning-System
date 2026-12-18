@@ -26,7 +26,7 @@ function Register() {
       setMessage('Creating account...')
 
       const response = await axios.post(
-        'http://127.0.0.1:8000/api/accounts/register/',
+        'https://learnhub-backend-w8i1.onrender.com/api/accounts/register/',
         {
           username,
           email,

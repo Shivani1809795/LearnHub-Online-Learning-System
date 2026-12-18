@@ -4,7 +4,7 @@ import axios from 'axios'
 import { Link, useNavigate } from 'react-router-dom'
 import './InstructorDashboard.css'
 
-const API = 'http://127.0.0.1:8000/api'
+const API = 'https://learnhub-backend-w8i1.onrender.com/api'
 
 function InstructorDashboard() {
   const navigate = useNavigate()
@@ -1152,7 +1152,7 @@ function InstructorDashboard() {
                                 href={
                                   lesson.material.startsWith('http')
                                     ? lesson.material
-                                    : `http://127.0.0.1:8000${lesson.material}`
+                                    : `https://learnhub-backend-w8i1.onrender.com${lesson.material}`
                                 }
                                 target="_blank"
                                 rel="noreferrer"

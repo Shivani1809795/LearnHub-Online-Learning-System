@@ -13,7 +13,7 @@ function Courses() {
     const fetchCourses = async () => {
       try {
         const response = await axios.get(
-          'http://127.0.0.1:8000/api/courses/'
+          'https://learnhub-backend-w8i1.onrender.com/api/courses/'
         )
 
         setCourses(response.data.results || response.data)
@@ -38,7 +38,7 @@ function Courses() {
 
     try {
       await axios.post(
-        'http://127.0.0.1:8000/api/enrollments/',
+        'https://learnhub-backend-w8i1.onrender.com/api/enrollments/',
         { course: courseId },
         {
           headers: {

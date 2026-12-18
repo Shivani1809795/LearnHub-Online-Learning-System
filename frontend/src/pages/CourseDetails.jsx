@@ -51,13 +51,13 @@ function CourseDetails() {
       try {
         const [courseResponse, lessonResponse, progressResponse] =
           await Promise.all([
-            axios.get(`http://127.0.0.1:8000/api/courses/${id}/`, {
+            axios.get(`https://learnhub-backend-w8i1.onrender.com/api/courses/${id}/`, {
               headers
             }),
-            axios.get('http://127.0.0.1:8000/api/learning/lessons/', {
+            axios.get('https://learnhub-backend-w8i1.onrender.com/api/learning/lessons/', {
               headers
             }),
-            axios.get('http://127.0.0.1:8000/api/learning/progress/', {
+            axios.get('https://learnhub-backend-w8i1.onrender.com/api/learning/progress/', {
               headers
             })
           ])
@@ -112,7 +112,7 @@ function CourseDetails() {
 
       if (existingProgress) {
         response = await axios.patch(
-          `http://127.0.0.1:8000/api/learning/progress/${existingProgress.id}/`,
+          `https://learnhub-backend-w8i1.onrender.com/api/learning/progress/${existingProgress.id}/`,
           { completed: true },
           { headers }
         )
@@ -124,7 +124,7 @@ function CourseDetails() {
         )
       } else {
         response = await axios.post(
-          'http://127.0.0.1:8000/api/learning/progress/',
+          'https://learnhub-backend-w8i1.onrender.com/api/learning/progress/',
           {
             lesson: selectedLesson.id,
             completed: true
@@ -203,7 +203,7 @@ function CourseDetails() {
                     href={
                       selectedLesson.material.startsWith('http')
                         ? selectedLesson.material
-                        : `http://127.0.0.1:8000${selectedLesson.material}`
+                        : `https://learnhub-backend-w8i1.onrender.com${selectedLesson.material}`
                     }
                     target="_blank"
                     rel="noreferrer"

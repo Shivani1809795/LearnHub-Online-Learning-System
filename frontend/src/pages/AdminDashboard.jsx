@@ -23,7 +23,7 @@ function AdminDashboard() {
 
       try {
         const response = await fetch(
-          'http://127.0.0.1:8000/api/accounts/admin-dashboard/',
+          'https://learnhub-backend-w8i1.onrender.com/api/accounts/admin-dashboard/',
           {
             headers: {
               Authorization: `Bearer ${token}`,
